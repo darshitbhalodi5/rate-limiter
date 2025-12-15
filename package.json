@@ -1,0 +1,16 @@
+{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "description": "POC for rate limiting",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run start"
+  },
+  "keywords": [],
+  "author": "Darshit Bhalodi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
